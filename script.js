@@ -1,6 +1,6 @@
 /* =====================================================================
    THIỆP NOEL – script.js
-   Phần 1: Màn hình khóa (mật khẩu 5 số)
+   Phần 1: Màn hình khóa (mật khẩu 4 số)
    Phần 2: Tuyết cho màn hình khóa
    Phần 3: Scene Giáng Sinh (canvas) + tấm thiệp
    ===================================================================== */
@@ -8,7 +8,7 @@
   "use strict";
 
   /* ---------- PHẦN 1: MẬT KHẨU ---------- */
-  const PASSWORD = "26023"; // cố định, chỉ so sánh đúng chuỗi
+  const PASSWORD = "2602"; // cố định, chỉ so sánh đúng chuỗi
   const LEN = 4;
 
   const $ = (id) => document.getElementById(id);
